@@ -42,55 +42,80 @@ The original version of iPlug was released in 2008 as part of Cockos' WDL librar
 iPlug2 targets the CLAP, VST2, VST3, AUv2, AUv3, AAX (Native) and the Web Audio Module (WAM) plug-in APIs. It can also produce standalone win32/macOS apps with audio and MIDI I/O, as well as Reaper extensions. Windows 8, macOS 10.13, and iOS 14 are the official minimum target platforms, but depending on the graphics backend used, you may be able to make it work on earlier operating systems.
 iPlug2 is licensed with a liberal zlib-like license, which means that it is free to use in closed source projects and is free from corporate interference.
 </p>
-<h1 id="iplug2-web-examples">Web Audio Module Examples</h1>
+<h1 id="iplug2-web-examples">Web Examples</h1>
+<p>These examples are built with iPlug2's WebAssembly target and run in your browser. Press the power button at the bottom left to start audio.</p>
 <table>
   <tbody>
     <tr>
       <td></td>
       <td><strong>src</strong></td>
-      <td align="center"><img src="WAM.jpg" height="60px" width="60px"></img></td>
+      <td><strong>demo</strong></td>
     </tr>
-    <tr>
-
     <tr>
       <td><strong>IPlugEffect</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugEffect/IPlugEffect.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugEffect/IPlugEffect.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IPlugEffect/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IPlugEffect/">Canvas</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugEffect/">Simple gain effect</a></td>
     </tr>
     <tr>
       <td><strong>IPlugInstrument</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugInstrument/IPlugInstrument.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugInstrument/IPlugInstrument.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IPlugInstrument/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IPlugInstrument/">Canvas</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugInstrument/">Polyphonic synth with on-screen keyboard</a></td>
+    </tr>
+    <tr>
+      <td><strong>IPlugDrumSynth</strong></td>
+      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugDrumSynth/IPlugDrumSynth.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugDrumSynth/IPlugDrumSynth.cpp" target="_blank">.cpp</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugDrumSynth/">Drum synth</a></td>
     </tr>
     <tr>
       <td><strong>IPlugControls</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugControls/IPlugControls.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugControls/IPlugControls.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IPlugControls/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IPlugControls/">Canvas</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugControls/">Tour of the IGraphics controls</a></td>
     </tr>
     <tr>
       <td><strong>IPlugResponsiveUI</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugResponsiveUI/IPlugResponsiveUI.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugResponsiveUI/IPlugResponsiveUI.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IPlugResponsiveUI/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IPlugResponsiveUI/">Canvas</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugResponsiveUI/">UI that adapts to the window size</a></td>
     </tr>
-<!--    <tr>
-      <td><strong>IPlugFaustDSP</strong></td>
-      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugFaustDSP/IPlugFaustDSP.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugFaustDSP/IPlugFaustDSP.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IPlugFaustDSP/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IPlugFaustDSP/">Canvas</a></td>
-    </tr> --> 
+    <tr>
+      <td><strong>IPlugVisualizer</strong></td>
+      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugVisualizer/IPlugVisualizer.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugVisualizer/IPlugVisualizer.cpp" target="_blank">.cpp</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugVisualizer/">Spectrum analyser</a></td>
+    </tr>
+    <tr>
+      <td><strong>IPlugChunks</strong></td>
+      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugChunks/IPlugChunks.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugChunks/IPlugChunks.cpp" target="_blank">.cpp</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugChunks/">Custom state chunks and presets</a></td>
+    </tr>
+    <tr>
+      <td><strong>IPlugWebUI</strong></td>
+      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugWebUI/IPlugWebUI.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugWebUI/IPlugWebUI.cpp" target="_blank">.cpp</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugWebUI/">HTML/JS user interface</a></td>
+    </tr>
+    <tr>
+      <td><strong>IPlugSvelteUI</strong></td>
+      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugSvelteUI/IPlugSvelteUI.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugSvelteUI/IPlugSvelteUI.cpp" target="_blank">.cpp</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugSvelteUI/">Svelte user interface</a></td>
+    </tr>
+    <tr>
+      <td><strong>IPlugP5js</strong></td>
+      <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugP5js/IPlugP5js.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Examples/IPlugP5js/IPlugP5js.cpp" target="_blank">.cpp</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IPlugP5js/">p5.js user interface</a></td>
+    </tr>
     <tr>
       <td><strong>IGraphicsTest</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Tests/IGraphicsTest/IGraphicsTest.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Tests/IGraphicsTest/IGraphicsTest.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IGraphicsTest/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IGraphicsTest/">Canvas</a></td>
+      <td><a href="https://iplug2.github.io/WASM/IGraphicsTest/">IGraphics drawing tests</a></td>
     </tr>
     <tr>
       <td><strong>IGraphicsStressTest</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Tests/IGraphicsStressTest/IGraphicsStressTest.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Tests/IGraphicsStressTest/IGraphicsStressTest.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/IGraphicsStressTest/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/IGraphicsStressTest/">Canvas</a></td>
-    </tr> 
- <!--   <td><strong>MetaParamTest</strong></td>
+      <td><a href="https://iplug2.github.io/WASM/IGraphicsStressTest/">IGraphics drawing stress test</a></td>
+    </tr>
+    <tr>
+      <td><strong>MetaParamTest</strong></td>
       <td><a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Tests/MetaParamTest/MetaParamTest.h" target="_blank">.h</a> | <a href="https://raw.githubusercontent.com/iPlug2/iPlug2/master/Tests/MetaParamTest/MetaParamTest.cpp" target="_blank">.cpp</a></td>
-      <td><a href="https://iplug2.github.io/NANOVG/MetaParamTest/">WebGL</a> | <a href="https://iplug2.github.io/CANVAS/MetaParamTest/">Canvas</a></td>
-    </tr> -->     
+      <td><a href="https://iplug2.github.io/WASM/MetaParamTest/">Parameters that control other parameters</a></td>
+    </tr>
   </tbody>
 </table>
 <h1 id="iplug2-plugin-examples">Plug-in Examples</h1>
